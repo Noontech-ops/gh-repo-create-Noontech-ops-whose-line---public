@@ -32,7 +32,7 @@ No dependencies. No build step. Opens from the file system.
 
 ## Status
 
-✅ v1 — complete and playable. See [docs/later.md](docs/later.md) for future ideas.
+✅ v1 — complete and playable.
 
 ## License
 
